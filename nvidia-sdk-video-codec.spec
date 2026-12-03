@@ -1,5 +1,5 @@
 Name:           nvidia-sdk-video-codec
-Version:        13.0.37
+Version:        13.1.24
 Release:        1%{?dist}
 Epoch:          1
 Summary:        A comprehensive set of APIs for hardware accelerated video encode and decode
@@ -18,7 +18,7 @@ Provides:       nvenc = %{?epoch}:%{version}-%{release}
 # Required for:
 # - libnvcuvid.so (NVDECODE)
 # - libnvidia-encode.so (NVENCODE)
-Requires:       nvidia-driver-cuda-libs >= 3:550.54.14
+Requires:       nvidia-driver-cuda-libs >= 3:610.43.02
 
 %description
 The SDK consists of two hardware acceleration interfaces:
@@ -49,6 +49,9 @@ install -m 644 -p Interface/* %{buildroot}%{_includedir}/%{name}/
 %{_includedir}/%{name}
  
 %changelog
+* Thu Dec 03 2026 Simone Caronni <negativo17@gmail.com> - 1:13.1.24-1
+- Update to 13.1.24.
+
 * Mon Feb 02 2026 Simone Caronni <negativo17@gmail.com> - 1:13.0.37-1
 - Update to 13.0.37.
 
